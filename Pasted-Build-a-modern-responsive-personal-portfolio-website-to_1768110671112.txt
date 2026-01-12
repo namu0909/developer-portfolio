@@ -1,0 +1,114 @@
+Build a modern, responsive personal portfolio website to showcase my skills, projects, and professional profile.
+
+Requirements:
+
+Clean, professional, and minimal UI design
+
+Fully responsive (desktop, tablet, mobile)
+
+Single-page or multi-page layout
+
+Sections to include:
+
+Home / Hero Section – My name, role (Student / Developer / Cyber Security Enthusiast), short tagline, and call-to-action button
+
+About Me – Brief professional summary, interests, and career goals
+
+Skills – Technical skills (Programming, Web Development, Cyber Security, Tools, etc.) with icons or progress bars
+
+Projects – Project cards with title, description, technologies used, and GitHub/live demo links
+
+Education & Certifications – Academic details and relevant certifications
+
+Contact Section – Contact form, email, phone, LinkedIn, GitHub links
+
+Footer – Copyright and social media icons
+
+Technical Preferences:
+
+Use HTML, CSS, and JavaScript (or React if preferred)
+
+Modern fonts and smooth animations
+
+SEO-friendly structure
+
+Well-commented and clean code
+
+Optional Features:
+
+Dark/Light mode toggle
+
+Download Resume button
+
+Smooth scrolling and hover effects
+
+Features to Implement:
+
+Interactive Resume Section
+
+Clickable sections (Education, Skills, Experience)
+
+Expand/collapse or tab-based layout
+
+Download Resume (PDF) button
+
+Interactive Portfolio Section
+
+Project cards with hover effects
+
+Filter projects by technology/category
+
+Modal or detail view for each project
+
+Contact Form with Email Notifications
+
+Fields: Name, Email, Subject, Message
+
+Client-side validation using JavaScript
+
+Backend or third-party email service integration (EmailJS / Formspree / Node.js)
+
+Success and error message feedback
+
+SEO-Friendly Structure
+
+Proper HTML5 semantic tags (header, nav, section, article, footer)
+
+Meta title, meta description, and keywords
+
+Optimized headings (H1–H3)
+
+Alt attributes for images
+
+Clean URLs and readable content
+
+change the name of John Doe to Namr Patel,
+Change the About me summary to "About Me
+I am a motivated and detail-oriented professional with a passion for building meaningful digital experiences. My work focuses on creating clean, user-friendly, and efficient solutions that showcase both technical skill and creative thinking. Through hands-on projects and continuous learning, I strive to improve my craft and stay up to date with modern tools and technologies. This portfolio highlights my skills, projects, and commitment to delivering high-quality work.
+
+If you want, I can tailor this further based on:
+
+Your field (developer, designer, student, etc.)
+
+Your experience level (beginner, professional, freelancer)
+
+A more casual or more formal tone"
+and change the all Project photos to related topic based on work
+
+change the email address to "namrpatel2210@gmail.com" ,
+and change the number of "+91 1234567890"
+and change the university name of "sankalchand patel university" and year of "2023 to 2026" and Bachelor of science in Information Technology and remove the High school diploma education
+
+remove all certificate and add the certificate og "GenAl Powered Data Analytics Job Simulation" in "Inspiring and empowering future professionals by TATA Forage and Certificate of Completion
+January 3rd, 2026"
+
+Remove the all experience and add the fresher related instruct and "one month(December 2025 - January 2026) internship of Future Interns website and course of Full Stack Development"
+and download resume to resume related templates add the properly and change the bio off  "Student / Developer / Cyber Security Enthusiast
+
+Passionate about building secure, scalable web applications and exploring the fascinating world of cybersecurity. Let's create something amazing together!" to "Student | Full Stack Developer
+Passionate about building secure, scalable full stack web applications and creating user-friendly digital experiences. I enjoy working across front-end and back-end technologies to deliver reliable, high-quality solutions"
+
+change the career goal to "Aspiring Full Stack Developer seeking to build scalable, real-world applications while continuously improving technical skills across front-end and back-end technologies. My goal is to contribute to impactful projects, learn from experienced professionals, and grow into a skilled software engineer." and change the About Me to "I am a student and aspiring Full Stack Developer passionate about building modern, scalable web applications. I enjoy working across both front-end and back-end technologies, continuously learning new tools, and applying my skills to real-world projects. I’m motivated by problem-solving, clean code, and creating meaningful digital experiences."
+
+remove the "Cybersecurity
+Passionate about security best practices and ethical hacking" and change background of all fronted page to amazing coding photos pages
